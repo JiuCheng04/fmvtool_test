@@ -1,0 +1,19 @@
+{
+	"name": "nxl.custompackage",
+	"version": "0.4.1",
+	"displayName": "FMVTool",
+	
+	"author":
+	{
+		"name": "nxl"
+	},
+	
+	"samples":
+	[
+		{
+			"displayName": "sample1",
+			"description": "This is TestSample sample1",
+			"path": "Samples~/Sample1"
+		}
+	]
+}
